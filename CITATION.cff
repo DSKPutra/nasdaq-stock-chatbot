@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "nasdaq stock chatbot"
+abstract: "NASDAQku.ID — chatbot analisis saham NASDAQ (UTS Data Mining): klasifikasi arah harga, clustering, deteksi anomali. Webapp themed with the Dea Saka Kurnia Putra design system."
+type: software
+authors:
+  - family-names: "Putra"
+    given-names: "Dea Saka Kurnia"
+    alias: "DSKPutra"
+repository-code: "https://github.com/DSKPutra/nasdaq-stock-chatbot"
+url: "https://github.com/DSKPutra/nasdaq-stock-chatbot"
